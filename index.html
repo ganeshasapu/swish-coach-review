@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Swish AI · Coach Film Review</title>
+		<link rel="icon" href="data:," />
+		<link rel="stylesheet" href="./studio.css" />
+		<script>window.SWISH_STATIC = true;</script>
+		<script type="module" src="./studio.js"></script>
+	</head>
+	<body>
+		<header>
+			<div class="brand">
+				<svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+					<circle cx="16" cy="16" r="15" fill="#F25C19" />
+					<path
+						d="M1 16h30M16 1v30M5 5q14 11 0 22M27 5q-14 11 0 22"
+						transform="rotate(-32 16 16)"
+						stroke="#151b24"
+						stroke-width="1.7"
+						fill="none"
+					/>
+				</svg>
+				Swish AI
+			</div>
+			<h1>Coach Film Review</h1>
+			<button id="drawer" aria-controls="rail">Clips</button>
+			<div class="headerRight">
+				<button id="coachBadge" class="pillBtn" title="Set your name or switch reviewer">
+					<span class="dot"></span>
+					<span id="coachNameLabel">Set your name</span>
+				</button>
+				<button id="helpBtn" class="pillBtn" title="How to review clips">
+					? How it works
+				</button>
+				<button id="shareReviewsBtn" class="shareBtn" hidden title="Download or share your completed reviews">
+					Send Reviews
+				</button>
+				<span id="agreement" class="adminOnly"></span>
+				<a id="exportLink" class="adminOnly" href="/api/export" download>Download JSON</a>
+				<button
+					id="sync"
+					class="adminOnly"
+					title="Merge saved labels into manifest.json, skipping rechecks"
+				>
+					Sync to manifest
+				</button>
+			</div>
+		</header>
+		<main>
+			<aside id="rail">
+				<div class="railHead">
+					<div class="railTop">
+						<h2>Clips</h2>
+						<span id="progress"></span>
+					</div>
+					<progress id="meter" value="0"></progress>
+					<div id="reviewerBar" class="reviewerBar" hidden></div>
+					<div id="filters"></div>
+				</div>
+				<nav id="queue" aria-label="Clips"></nav>
+			</aside>
+			<section id="deck" aria-label="Clip player">
+				<div class="deckHead">
+					<span id="number"></span>
+					<button id="pose" aria-pressed="false" title="Show/hide AI skeleton overlay">
+						<svg
+							viewBox="0 0 20 20"
+							width="16"
+							height="16"
+							stroke="currentColor"
+							fill="none"
+							stroke-width="1.6"
+							stroke-linecap="round"
+						>
+							<circle cx="10" cy="3" r="2" />
+							<path d="m3 4 3 4h8l3-4m-7 4v5l-4 5m4-5 4 5" /></svg
+						>Pose
+					</button>
+					<button id="prev" aria-label="Previous clip">← Prev</button>
+					<button id="next" aria-label="Next clip">Next →</button>
+				</div>
+				<h2 id="title">Loading clips…</h2>
+				<div id="screen">
+					<video muted loop autoplay playsinline></video>
+					<canvas hidden></canvas>
+					<div id="videoError" role="alert"></div>
+				</div>
+				<div class="transport">
+					<div id="timeline">
+						<input
+							aria-label="Seek video"
+							id="seek"
+							type="range"
+							step="any"
+							min="0"
+							max="1"
+							value="0"
+						/>
+						<div id="marks"></div>
+					</div>
+					<div class="controls">
+						<button id="back" aria-label="Previous frame" title="Step back 1 frame (,)">❮</button>
+						<button id="play" aria-label="Play or pause" title="Play / Pause (Space)">▶</button>
+						<button id="forward" aria-label="Next frame" title="Step forward 1 frame (.)">❯</button>
+						<time id="time"></time>
+						<div id="rates" aria-label="Playback speed">
+							<button data-rate=".25">0.25×</button
+							><button data-rate=".5">0.5×</button
+							><button data-rate="1">1×</button>
+						</div>
+					</div>
+					<div id="releases"></div>
+				</div>
+			</section>
+			<section id="review" aria-label="Clip review">
+				<div id="scroll">
+					<div id="quickTip" class="quickTip">
+						<strong>Your 3 quick steps:</strong> Watch the clip, pick whether the shot went in, then agree/disagree with our AI and check any form flaws you spot.
+					</div>
+					<div id="stepOutcome" class="stepCard"></div>
+					<div id="stepAI" class="stepCard"></div>
+					<div id="stepFlaws" class="stepCard"></div>
+					<div id="stepExtras" class="stepCard compactCard"></div>
+				</div>
+				<div id="actions">
+					<div class="actionMeta">
+						<span id="status" class="statusBadge"></span>
+						<span id="summaryLine" class="summaryLine"></span>
+					</div>
+					<div class="actionBtns">
+						<button
+							id="recheck"
+							title="Skip for now and come back later"
+						>
+							Skip / Recheck
+						</button>
+						<button id="save">Save &amp; Next Clip →</button>
+					</div>
+				</div>
+			</section>
+		</main>
+		<footer>
+			<span><kbd>Space</kbd> Play/pause</span>
+			<span><kbd>,</kbd> <kbd>.</kbd> Step frame</span>
+			<span><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> Speed</span>
+			<span><kbd>M</kbd> Make · <kbd>X</kbd> Miss · <kbd>U</kbd> Can't tell</span>
+			<span><kbd>A</kbd> Agree with AI</span>
+			<span><kbd>↵</kbd> Save &amp; next</span>
+			<span><kbd>←</kbd> <kbd>→</kbd> Clips</span>
+		</footer>
+		<div id="toast" role="status" hidden></div>
+
+		<div id="guideModal" class="modalBackdrop" hidden>
+			<div class="modalCard" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+				<div class="modalHeader">
+					<span class="modalEyebrow">SWISH AI · COACH REVIEW GUIDE</span>
+					<h2 id="guideTitle">Help train our AI shooting coach</h2>
+					<p>
+						Watch each short free-throw clip (~5–10 sec) and tell us what you really see. Takes about 5–10 minutes total, and saves after every clip.
+					</p>
+				</div>
+				<ol class="guideSteps">
+					<li>
+						<span class="stepNum">1</span>
+						<div>
+							<strong>Did the shot go in?</strong>
+							<p>Tap <b>Make</b>, <b>Miss</b>, or <b>Can't tell</b>. If the clip is just dribbling or warm-up, tap <b>Not a shot</b>.</p>
+						</div>
+					</li>
+					<li>
+						<span class="stepNum">2</span>
+						<div>
+							<strong>Grade what our AI spotted</strong>
+							<p>Look at each form issue our AI flagged and tap <b>Agree</b> or <b>Disagree</b>. You can also tap <b>Agree with all AI calls</b> in one click.</p>
+						</div>
+					</li>
+					<li>
+						<span class="stepNum">3</span>
+						<div>
+							<strong>Check any other flaws you see</strong>
+							<p>Tick the checkboxes for any form issues you notice (or check <b>Clean form — no flaws</b>), then click <b>Save &amp; Next Clip</b>. Use <b>0.5×</b> slow-mo or <b>Pose</b> anytime.</p>
+						</div>
+					</li>
+				</ol>
+				<form id="coachForm" class="coachForm">
+					<label for="coachNameInput">Your name (keeps your reviews separate from other coaches)</label>
+					<div class="coachInputRow">
+						<input
+							id="coachNameInput"
+							type="text"
+							placeholder="e.g. Coach Mike"
+							maxlength="50"
+							autocomplete="name"
+						/>
+						<button type="submit" id="startReviewBtn">Start Reviewing →</button>
+					</div>
+					<p id="coachNameHint" class="modalHint"></p>
+				</form>
+			</div>
+		</div>
+
+		<div id="exportModal" class="modalBackdrop" hidden>
+			<div class="modalCard" role="dialog" aria-modal="true" aria-labelledby="exportTitle">
+				<div class="modalHeader">
+					<span class="modalEyebrow">SEND YOUR REVIEWS</span>
+					<h2 id="exportTitle">Thanks for reviewing!</h2>
+					<p id="exportSummary">Your reviews are saved automatically in your browser. Send them back using any option below.</p>
+				</div>
+				<div class="exportActions">
+					<button type="button" id="nativeShareBtn" class="primaryExportBtn" hidden>
+						Share / Text Reviews File
+					</button>
+					<button type="button" id="downloadJsonBtn" class="primaryExportBtn">
+						Download Reviews (.json)
+					</button>
+					<button type="button" id="copyJsonBtn">
+						Copy Reviews to Clipboard
+					</button>
+					<button type="button" id="closeExportBtn" class="ghostBtn">
+						Back to Clips
+					</button>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>

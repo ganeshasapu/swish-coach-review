@@ -1,0 +1,3428 @@
+{
+  "generatedAt": "2026-12-18T17:12:47.354Z",
+  "clips": [
+    {
+      "id": "ft-01-iphone-floor-gym-side",
+      "title": "iPhone on Gym Floor — Amateur Free Throw Form Check (Portrait Side)",
+      "fps": 30,
+      "durationSec": 8.5,
+      "videoUrl": "./media/videos/ft-01-iphone-floor-gym-side.mp4",
+      "poseUrl": "./media/poses/ft-01-iphone-floor-gym-side.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "low_set_point",
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "torso_lean"
+        ],
+        "handedness": "right",
+        "cameraView": "side",
+        "split": "dev",
+        "notes": "Real 9:16 portrait iPhone propped on a rec-gym floor ('What's wrong with my shooting form?'); solo amateur walks to the line and shoots from pure side profile with minimal knee load and quick arm drop."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "left",
+            "label": "left hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_narrow_stance",
+            "label": "Narrow Stance",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "two_motion_hitch",
+            "label": "Two-Motion Hitch",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "slow_release",
+            "label": "Sluggish Shot Tempo",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_release_point",
+            "label": "Low Release Point",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          }
+        ],
+        "releases": [
+          4.67
+        ],
+        "drill": "Hold-Until-the-Swish",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-02-iphone-baseline-front",
+      "title": "iPhone Under Basket — Rec Gym Made Free Throw (Portrait Front)",
+      "fps": 30,
+      "durationSec": 6.5,
+      "videoUrl": "./media/videos/ft-02-iphone-baseline-front.mp4",
+      "poseUrl": "./media/poses/ft-02-iphone-baseline-front.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "MAKE"
+        ],
+        "expectedFlaws": [
+          "elbow_alignment",
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "stance_width",
+          "head_stability"
+        ],
+        "handedness": "right",
+        "cameraView": "front",
+        "split": "dev",
+        "notes": "Real 9:16 portrait iPhone propped on the baseline under the hoop in a rec gym; full shooter and rim directly overhead, noticeable shooting-elbow flare at set point, clean swish."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "front",
+            "label": "front view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_wide_stance",
+            "label": "Overly Wide Stance",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "knee_valgus",
+            "label": "Knees Caving Inward",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_elbow_flare",
+            "label": "Elbow Flare",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          }
+        ],
+        "releases": [
+          3.17
+        ],
+        "drill": "Hold-Until-the-Swish",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-03-iphone-handheld-angled",
+      "title": "Handheld iPhone at Rec Gym — Senior Amateur Free Throw (Portrait Angled)",
+      "fps": 30,
+      "durationSec": 10,
+      "videoUrl": "./media/videos/ft-03-iphone-handheld-angled.mp4",
+      "poseUrl": "./media/poses/ft-03-iphone-handheld-angled.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "MAKE"
+        ],
+        "expectedFlaws": [
+          "low_set_point",
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "head_stability"
+        ],
+        "handedness": "right",
+        "cameraView": "angled",
+        "split": "dev",
+        "notes": "9:16 portrait handheld iPhone filmed by a friend at a rec gym (82-year-old shooter); authentic casual handheld camera panning briefly to show the made free throw."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "left",
+            "label": "left hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "angled",
+            "label": "angled view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_narrow_stance",
+            "label": "Narrow Stance",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_release_point",
+            "label": "Low Release Point",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "short_arm_extension",
+            "label": "Incomplete Arm Extension",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "balance_drift",
+            "label": "Post-Release Balance Sway",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          }
+        ],
+        "releases": [
+          6.73
+        ],
+        "drill": "Hold-Until-the-Swish",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-04-iphone-gym-front",
+      "title": "Portrait Phone in School Gym — Textbook Free Throw (Portrait Front)",
+      "fps": 30,
+      "durationSec": 8.4,
+      "videoUrl": "./media/videos/ft-04-iphone-gym-front.mp4",
+      "poseUrl": "./media/poses/ft-04-iphone-gym-front.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [],
+        "expectedGood": [
+          "stance_width",
+          "elbow_alignment",
+          "shoulders_level",
+          "arm_extension",
+          "follow_through_hold"
+        ],
+        "handedness": "right",
+        "cameraView": "front",
+        "split": "dev",
+        "notes": "Native portrait front-view gym recording (pillarboxes cropped to 400x720); balanced shoulder-width stance, aligned shooting elbow, level shoulders, and textbook held follow-through."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "front",
+            "label": "front view",
+            "shots": [
+              1
+            ]
+          }
+        ],
+        "releases": [
+          2.57
+        ],
+        "drill": null,
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-05-driveway-behind-angled",
+      "title": "Outdoor Gravel Driveway — Behind-Shooter Made Free Throw (Angled)",
+      "fps": 30,
+      "durationSec": 8.03,
+      "videoUrl": "./media/videos/ft-05-driveway-behind-angled.mp4",
+      "poseUrl": "./media/poses/ft-05-driveway-behind-angled.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "MAKE"
+        ],
+        "expectedFlaws": [
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "shoulders_level",
+          "head_stability"
+        ],
+        "handedness": "right",
+        "cameraView": "angled",
+        "split": "dev",
+        "notes": "Casual backyard gravel driveway tripod angle behind shooter with hoop ahead; regular player in jeans shooting a minimal-knee-bend set shot straight through the net."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "angled",
+            "label": "angled view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_release_point",
+            "label": "Low Release Point",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          }
+        ],
+        "releases": [
+          3.97
+        ],
+        "drill": "Hold-Until-the-Swish",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-06-outdoor-covered-lefty-side",
+      "title": "Covered Outdoor Court — Left-Handed Two-Shot Free Throws (Side View)",
+      "fps": 30,
+      "durationSec": 15.5,
+      "videoUrl": "./media/videos/ft-06-outdoor-covered-lefty-side.mp4",
+      "poseUrl": "./media/poses/ft-06-outdoor-covered-lefty-side.pose.json",
+      "initial": {
+        "expectedShots": 2,
+        "expectedOutcomes": [
+          "UNKNOWN",
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "low_set_point"
+        ],
+        "expectedGood": [
+          "knee_load",
+          "arm_extension",
+          "follow_through_hold"
+        ],
+        "handedness": "left",
+        "cameraView": "side",
+        "split": "dev",
+        "notes": "Tripod-height side view at a covered outdoor community court with hoop visible; solo left-handed amateur shooting two consecutive free throws with deep dip and held left finish."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 2,
+            "label": "2 shots",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "left",
+            "label": "left hand",
+            "shots": [
+              1,
+              2
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1,
+              2
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "excessive_squat",
+            "label": "Over-Squatting Load",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "torso_collapse",
+            "label": "Chest Dropping at Load",
+            "shots": [
+              1,
+              2
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "head_instability",
+            "label": "Head Bobbing Off Target",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_release_point",
+            "label": "Low Release Point",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_open_elbow_angle",
+            "label": "Over-Open Elbow Angle",
+            "shots": [
+              2
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "early_arm_fire",
+            "label": "Arm Firing Before Legs",
+            "shots": [
+              2
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              2
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_set_point",
+            "label": "Low Set Point",
+            "shots": [],
+            "severity": "major",
+            "coach": true
+          }
+        ],
+        "releases": [
+          3.7,
+          11.4
+        ],
+        "drill": "Pound to High Set",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-07-outdoor-lefty-side-multi",
+      "title": "Outdoor Campus Court — Left-Handed Two-Shot Free Throws (Side View)",
+      "fps": 30,
+      "durationSec": 17,
+      "videoUrl": "./media/videos/ft-07-outdoor-lefty-side-multi.mp4",
+      "poseUrl": "./media/poses/ft-07-outdoor-lefty-side-multi.pose.json",
+      "initial": {
+        "expectedShots": 2,
+        "expectedOutcomes": [
+          "UNKNOWN",
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "low_set_point"
+        ],
+        "expectedGood": [
+          "knee_load",
+          "arm_extension",
+          "follow_through_hold"
+        ],
+        "handedness": "left",
+        "cameraView": "side",
+        "split": "dev",
+        "notes": "Outdoor campus court side view (letterboxes cropped) showing two left-handed free throws; pronounced squat knee load and chest-to-chin set point."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 3,
+            "label": "3 shots",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "left",
+            "label": "left hand",
+            "shots": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_set_point",
+            "label": "Low Set Point",
+            "shots": [
+              1,
+              2,
+              3
+            ],
+            "severity": "major",
+            "coach": true
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_deep_ball_dip",
+            "label": "Deep Ball Dip",
+            "shots": [
+              2,
+              3
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "torso_collapse",
+            "label": "Chest Dropping at Load",
+            "shots": [
+              3
+            ],
+            "severity": "minor",
+            "coach": false
+          }
+        ],
+        "releases": [
+          3.1,
+          7.73,
+          12.43
+        ],
+        "drill": "Pound to High Set",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-08-outdoor-park-side",
+      "title": "Outdoor Park Court — Amateur Teen Free Throw (Side View)",
+      "fps": 30,
+      "durationSec": 8.03,
+      "videoUrl": "./media/videos/ft-08-outdoor-park-side.mp4",
+      "poseUrl": "./media/poses/ft-08-outdoor-park-side.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "low_set_point",
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "knee_load"
+        ],
+        "handedness": "right",
+        "cameraView": "side",
+        "split": "dev",
+        "notes": "Outdoor neighborhood park court pure side view; noticeable forward torso lean during knee bend, low chin-level set point, and truncated follow-through."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_narrow_stance",
+            "label": "Narrow Stance",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "excessive_squat",
+            "label": "Over-Squatting Load",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_no_dip",
+            "label": "No Rhythm Dip",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "high_set_point",
+            "label": "Overly High Set Point",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_open_elbow_angle",
+            "label": "Over-Open Elbow Angle",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "two_motion_hitch",
+            "label": "Two-Motion Hitch",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "slow_release",
+            "label": "Sluggish Shot Tempo",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "balance_drift",
+            "label": "Post-Release Balance Sway",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          }
+        ],
+        "releases": [
+          7.57
+        ],
+        "drill": "Hold-Until-the-Swish",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-09-gym-floor-teen-angled",
+      "title": "Phone on Gym Floor — Teen Two-Shot Practice Form Check (Angled View)",
+      "fps": 30,
+      "durationSec": 14,
+      "videoUrl": "./media/videos/ft-09-gym-floor-teen-angled.mp4",
+      "poseUrl": "./media/poses/ft-09-gym-floor-teen-angled.pose.json",
+      "initial": {
+        "expectedShots": 2,
+        "expectedOutcomes": [
+          "UNKNOWN",
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "low_set_point"
+        ],
+        "expectedGood": [
+          "arm_extension",
+          "follow_through_hold"
+        ],
+        "handedness": "right",
+        "cameraView": "angled",
+        "split": "dev",
+        "notes": "Teenager propping camera directly on a rec-gym floor ('My shooting form #2') with hoop visible at top-left; two consecutive solo free-throw attempts."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 2,
+            "label": "2 shots",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1,
+              2
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "angled",
+            "label": "angled view",
+            "shots": [
+              1,
+              2
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "hip_sway_load",
+            "label": "Lateral Hip Sway",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_set_point",
+            "label": "Low Set Point",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "balance_drift",
+            "label": "Post-Release Balance Sway",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "shallow_knee_load",
+            "label": "Stiff Knees / Shallow Load",
+            "shots": [
+              2
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "high_set_point",
+            "label": "Overly High Set Point",
+            "shots": [
+              2
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_open_elbow_angle",
+            "label": "Over-Open Elbow Angle",
+            "shots": [
+              2
+            ],
+            "severity": "major",
+            "coach": false
+          }
+        ],
+        "releases": [
+          2.37,
+          11.13
+        ],
+        "drill": "Pound to High Set",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-10-rec-gym-angled-multi",
+      "title": "Empty Rec Gym Floor Camera — Three Consecutive Swishes (Angled View)",
+      "fps": 30,
+      "durationSec": 13,
+      "videoUrl": "./media/videos/ft-10-rec-gym-angled-multi.mp4",
+      "poseUrl": "./media/poses/ft-10-rec-gym-angled-multi.pose.json",
+      "initial": {
+        "expectedShots": 3,
+        "expectedOutcomes": [
+          "MAKE",
+          "MAKE",
+          "MAKE"
+        ],
+        "expectedFlaws": [
+          "low_set_point"
+        ],
+        "expectedGood": [
+          "arm_extension",
+          "follow_through_hold",
+          "shot_tempo"
+        ],
+        "handedness": "right",
+        "cameraView": "angled",
+        "split": "dev",
+        "notes": "Empty rec gym with phone/camera at waist height showing full shooter and full hoop with return chute; amateur shooter sinks 3 consecutive free throws with stiff-knee set-shot mechanics."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 4,
+            "label": "4 shots",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "angled",
+            "label": "angled view",
+            "shots": [
+              1,
+              2
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_pinched_elbow_angle",
+            "label": "Pinched Elbow Angle",
+            "shots": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "slow_release",
+            "label": "Sluggish Shot Tempo",
+            "shots": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "head_instability",
+            "label": "Head Bobbing Off Target",
+            "shots": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_release_point",
+            "label": "Low Release Point",
+            "shots": [
+              1,
+              3
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "short_arm_extension",
+            "label": "Incomplete Arm Extension",
+            "shots": [
+              1,
+              3
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "severity": "major",
+            "coach": true
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_deep_ball_dip",
+            "label": "Deep Ball Dip",
+            "shots": [
+              2,
+              4
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "hip_sway_load",
+            "label": "Lateral Hip Sway",
+            "shots": [
+              2
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              3,
+              4
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "shallow_knee_load",
+            "label": "Stiff Knees / Shallow Load",
+            "shots": [
+              3,
+              4
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_inconsistent_tempo",
+            "label": "Inconsistent Shot Tempo",
+            "shots": [],
+            "coach": false
+          }
+        ],
+        "releases": [
+          1.93,
+          4.33,
+          7.13,
+          9.73
+        ],
+        "drill": "Hold-Until-the-Swish",
+        "mixed": true
+      }
+    },
+    {
+      "id": "ft-11-hs-gym-side-multi",
+      "title": "Empty School Gym Tripod — Two Consecutive Made Free Throws (Side View)",
+      "fps": 30,
+      "durationSec": 13,
+      "videoUrl": "./media/videos/ft-11-hs-gym-side-multi.mp4",
+      "poseUrl": "./media/poses/ft-11-hs-gym-side-multi.pose.json",
+      "initial": {
+        "expectedShots": 2,
+        "expectedOutcomes": [
+          "MAKE",
+          "MAKE"
+        ],
+        "expectedFlaws": [
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "set_point_height",
+          "torso_lean",
+          "arm_extension"
+        ],
+        "handedness": "right",
+        "cameraView": "side",
+        "split": "dev",
+        "notes": "Empty high-school gym tripod side view with both shooter and basket clearly framed; solo amateur sinks two consecutive free throws with upright posture and quick arm recoil."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 2,
+            "label": "2 shots",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1,
+              2
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1,
+              2
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "shallow_knee_load",
+            "label": "Stiff Knees / Shallow Load",
+            "shots": [
+              1,
+              2
+            ],
+            "severity": "major",
+            "coach": true
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_no_dip",
+            "label": "No Rhythm Dip",
+            "shots": [
+              1,
+              2
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_elbow_flare",
+            "label": "Elbow Flare",
+            "shots": [
+              1,
+              2
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "slow_release",
+            "label": "Sluggish Shot Tempo",
+            "shots": [
+              1,
+              2
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "early_arm_fire",
+            "label": "Arm Firing Before Legs",
+            "shots": [
+              2
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              2
+            ],
+            "severity": "minor",
+            "coach": false
+          }
+        ],
+        "releases": [
+          2.57,
+          9.63
+        ],
+        "drill": "Sit-in-the-Chair Load",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-12-youth-gym-swish-multi",
+      "title": "Youth School Gym — Three Consecutive Free Throws (Angled View)",
+      "fps": 30,
+      "durationSec": 15.5,
+      "videoUrl": "./media/videos/ft-12-youth-gym-swish-multi.mp4",
+      "poseUrl": "./media/poses/ft-12-youth-gym-swish-multi.pose.json",
+      "initial": {
+        "expectedShots": 3,
+        "expectedOutcomes": [
+          "MAKE",
+          "MAKE",
+          "MAKE"
+        ],
+        "expectedFlaws": [
+          "low_set_point"
+        ],
+        "expectedGood": [
+          "knee_load",
+          "arm_extension",
+          "follow_through_hold",
+          "shot_tempo"
+        ],
+        "handedness": "right",
+        "cameraView": "angled",
+        "split": "dev",
+        "notes": "School gym court-level angled view with hoop visible; youth player drains three consecutive free throws with rhythmic leg load and held follow-through."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 3,
+            "label": "3 shots",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "angled",
+            "label": "angled view",
+            "shots": [
+              1,
+              2
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "shallow_knee_load",
+            "label": "Stiff Knees / Shallow Load",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "slow_release",
+            "label": "Sluggish Shot Tempo",
+            "shots": [
+              1,
+              3
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "hip_sway_load",
+            "label": "Lateral Hip Sway",
+            "shots": [
+              2
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              3
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_pinched_elbow_angle",
+            "label": "Pinched Elbow Angle",
+            "shots": [
+              3
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_inconsistent_tempo",
+            "label": "Inconsistent Shot Tempo",
+            "shots": [],
+            "coach": false
+          }
+        ],
+        "releases": [
+          1.63,
+          5.57,
+          12.13
+        ],
+        "drill": null,
+        "mixed": true
+      }
+    },
+    {
+      "id": "ft-13-youth-red-curtain-angled",
+      "title": "Rec Gym Youth Practice — Low Set & Two-Hand Push (Angled View)",
+      "fps": 30,
+      "durationSec": 9,
+      "videoUrl": "./media/videos/ft-13-youth-red-curtain-angled.mp4",
+      "poseUrl": "./media/poses/ft-13-youth-red-curtain-angled.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "low_set_point",
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "stance_width"
+        ],
+        "handedness": "right",
+        "cameraView": "angled",
+        "split": "dev",
+        "notes": "Rec-gym handheld court-level angle of a young player; classic youth mechanics starting from waist/chest push with both hands and immediate arm drop."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "angled",
+            "label": "angled view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_set_point",
+            "label": "Low Set Point",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "shoulder_tilt",
+            "label": "Tilted Shoulders",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          }
+        ],
+        "releases": [
+          5.7
+        ],
+        "drill": "Pound to High Set",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-14-youth-landon-side",
+      "title": "Elementary Gym Phone Camera — 9-Year-Old Free Throw (Side View)",
+      "fps": 30,
+      "durationSec": 8.5,
+      "videoUrl": "./media/videos/ft-14-youth-landon-side.mp4",
+      "poseUrl": "./media/poses/ft-14-youth-landon-side.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "MAKE"
+        ],
+        "expectedFlaws": [
+          "low_set_point",
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "knee_load",
+          "shot_tempo"
+        ],
+        "handedness": "right",
+        "cameraView": "side",
+        "split": "dev",
+        "notes": "Elementary school gym court-level side view with hoop visible; 9-year-old shooter swishes a free throw with typical youth chest set point for power and fast recoil."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "head_instability",
+            "label": "Head Bobbing Off Target",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_release_point",
+            "label": "Low Release Point",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          }
+        ],
+        "releases": [
+          6.8
+        ],
+        "drill": "Hold-Until-the-Swish",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-15-youth-clean-side",
+      "title": "School Gym Side View — Youth Clean Form & Held Finish (Side View)",
+      "fps": 30,
+      "durationSec": 3.17,
+      "videoUrl": "./media/videos/ft-15-youth-clean-side.mp4",
+      "poseUrl": "./media/poses/ft-15-youth-clean-side.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [],
+        "expectedGood": [
+          "set_point_height",
+          "arm_extension",
+          "torso_lean",
+          "follow_through_hold",
+          "head_stability"
+        ],
+        "handedness": "right",
+        "cameraView": "side",
+        "split": "dev",
+        "notes": "Uncluttered school-gym phone-height side view of a youth girl with disciplined fundamentals: forehead set point, tall posture, full vertical extension, and long follow-through hold."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "left",
+            "label": "left hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_no_dip",
+            "label": "No Rhythm Dip",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "short_arm_extension",
+            "label": "Incomplete Arm Extension",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          }
+        ],
+        "releases": [
+          1.93
+        ],
+        "drill": null,
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-16-youth-clean-front",
+      "title": "School Gym Front View — Youth Clean Alignment (Front View)",
+      "fps": 30,
+      "durationSec": 3.2,
+      "videoUrl": "./media/videos/ft-16-youth-clean-front.mp4",
+      "poseUrl": "./media/poses/ft-16-youth-clean-front.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [],
+        "expectedGood": [
+          "stance_width",
+          "set_point_height",
+          "elbow_alignment",
+          "shoulders_level",
+          "arm_extension",
+          "follow_through_hold"
+        ],
+        "handedness": "right",
+        "cameraView": "front",
+        "split": "dev",
+        "notes": "Matching school-gym court-level front view; balanced shoulder-width stance, aligned shooting elbow, level shoulders, and high held follow-through."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "front",
+            "label": "front view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "rushed_tempo",
+            "label": "Rushed Upward Tempo",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          }
+        ],
+        "releases": [
+          2.03
+        ],
+        "drill": null,
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-17-amateur-purple-front",
+      "title": "School Gym Front View — Narrow Stance & Dropped Finish (Front View)",
+      "fps": 30,
+      "durationSec": 4,
+      "videoUrl": "./media/videos/ft-17-amateur-purple-front.mp4",
+      "poseUrl": "./media/poses/ft-17-amateur-purple-front.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "no_follow_through",
+          "elbow_alignment"
+        ],
+        "expectedGood": [
+          "head_stability"
+        ],
+        "handedness": "right",
+        "cameraView": "front",
+        "split": "dev",
+        "notes": "Court-level school gym front view of an amateur shooter; noticeably narrow feet, slight elbow flare at set point, and immediate arm drop after release."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "front",
+            "label": "front view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_narrow_stance",
+            "label": "Narrow Stance",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_elbow_flare",
+            "label": "Elbow Flare",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "slow_release",
+            "label": "Sluggish Shot Tempo",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          }
+        ],
+        "releases": [
+          2.37
+        ],
+        "drill": "Hold-Until-the-Swish",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-18-amateur-make-front",
+      "title": "Rec Gym Front View — Amateur Made Free Throw (Front View)",
+      "fps": 30,
+      "durationSec": 7.57,
+      "videoUrl": "./media/videos/ft-18-amateur-make-front.mp4",
+      "poseUrl": "./media/poses/ft-18-amateur-make-front.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "MAKE"
+        ],
+        "expectedFlaws": [
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "shoulders_level",
+          "arm_extension",
+          "head_stability"
+        ],
+        "handedness": "right",
+        "cameraView": "front",
+        "split": "dev",
+        "notes": "Stationary gym front view of an amateur making a free throw (ball returns from net past camera); narrow base and quick follow-through drop."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "front",
+            "label": "front view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_set_point",
+            "label": "Low Set Point",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_elbow_flare",
+            "label": "Elbow Flare",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "slow_release",
+            "label": "Sluggish Shot Tempo",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          }
+        ],
+        "releases": [
+          4.4
+        ],
+        "drill": "Pound to High Set",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-19-amateur-flare-front",
+      "title": "Rec Gym Front View — Amateur Elbow Flare & Narrow Base (Front View)",
+      "fps": 30,
+      "durationSec": 9.77,
+      "videoUrl": "./media/videos/ft-19-amateur-flare-front.mp4",
+      "poseUrl": "./media/poses/ft-19-amateur-flare-front.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "elbow_alignment",
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "knee_load"
+        ],
+        "handedness": "right",
+        "cameraView": "front",
+        "split": "dev",
+        "notes": "Court-level gym front view (time-normalized 4x from slow-mo to ~9.7s real-time); visible narrow stance, flared shooting elbow at set point, and immediate arm drop."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "front",
+            "label": "front view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_narrow_stance",
+            "label": "Narrow Stance",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_elbow_flare",
+            "label": "Elbow Flare",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "slow_release",
+            "label": "Sluggish Shot Tempo",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          }
+        ],
+        "releases": [
+          4.43
+        ],
+        "drill": "Hold-Until-the-Swish",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-20-amateur-low-set-side",
+      "title": "Eye-Level Tripod — Amateur Low Set Point Free Throw (Side View)",
+      "fps": 30,
+      "durationSec": 3.87,
+      "videoUrl": "./media/videos/ft-20-amateur-low-set-side.mp4",
+      "poseUrl": "./media/poses/ft-20-amateur-low-set-side.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "low_set_point"
+        ],
+        "expectedGood": [
+          "knee_load",
+          "arm_extension",
+          "follow_through_hold"
+        ],
+        "handedness": "right",
+        "cameraView": "side",
+        "split": "dev",
+        "notes": "Clean eye-level tripod side view with clear chest-level low set point pushing upward into solid final arm extension."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "torso_collapse",
+            "label": "Chest Dropping at Load",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_set_point",
+            "label": "Low Set Point",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_pinched_elbow_angle",
+            "label": "Pinched Elbow Angle",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          }
+        ],
+        "releases": [
+          1.67
+        ],
+        "drill": "Pound to High Set",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-21-college-gym-side",
+      "title": "Empty Gym Full-Court Side View — Made Free Throw with Hoop Visible",
+      "fps": 30,
+      "durationSec": 5.8,
+      "videoUrl": "./media/videos/ft-21-college-gym-side.mp4",
+      "poseUrl": "./media/poses/ft-21-college-gym-side.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "MAKE"
+        ],
+        "expectedFlaws": [
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "knee_load",
+          "set_point_height",
+          "torso_lean",
+          "arm_extension"
+        ],
+        "handedness": "right",
+        "cameraView": "side",
+        "split": "dev",
+        "notes": "Pristine empty-gym tripod side view showing full shooter silhouette and full hoop/backboard; smooth arc into a swish, but shooter drops follow-through early."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_no_dip",
+            "label": "No Rhythm Dip",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "short_arm_extension",
+            "label": "Incomplete Arm Extension",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          }
+        ],
+        "releases": [
+          2.07
+        ],
+        "drill": "Hold-Until-the-Swish",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-22-college-lab-side",
+      "title": "Eye-Level Tripod — Textbook College Free Throw Form (Side View)",
+      "fps": 30,
+      "durationSec": 9,
+      "videoUrl": "./media/videos/ft-22-college-lab-side.mp4",
+      "poseUrl": "./media/poses/ft-22-college-lab-side.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [],
+        "expectedGood": [
+          "knee_load",
+          "dip_depth",
+          "set_point_height",
+          "elbow_angle_set",
+          "release_height",
+          "arm_extension",
+          "torso_lean",
+          "follow_through_hold",
+          "head_stability"
+        ],
+        "handedness": "right",
+        "cameraView": "side",
+        "split": "dev",
+        "notes": "Clean eye-level tripod side-profile recording (time-normalized 5x from high-speed slow-mo to ~9s real-time); textbook college form with long follow-through hold."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "two_motion_hitch",
+            "label": "Two-Motion Hitch",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "slow_release",
+            "label": "Sluggish Shot Tempo",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          }
+        ],
+        "releases": [
+          3.3
+        ],
+        "drill": null,
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-23-college-lab-rear-front",
+      "title": "Eye-Level Behind-Shooter Tripod — Made Free Throw (Rear/Frontal View)",
+      "fps": 30,
+      "durationSec": 8.57,
+      "videoUrl": "./media/videos/ft-23-college-lab-rear-front.mp4",
+      "poseUrl": "./media/poses/ft-23-college-lab-rear-front.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "MAKE"
+        ],
+        "expectedFlaws": [
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "shoulders_level",
+          "release_height",
+          "head_stability"
+        ],
+        "handedness": "right",
+        "cameraView": "front",
+        "split": "dev",
+        "notes": "Clean eye-level tripod directly behind shooter with hoop straight ahead (time-normalized 3.5x from slow-mo to ~8.6s real-time); ball drops straight through the net."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "front",
+            "label": "front view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_narrow_stance",
+            "label": "Narrow Stance",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "shallow_knee_load",
+            "label": "Stiff Knees / Shallow Load",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          }
+        ],
+        "releases": [
+          1.6
+        ],
+        "drill": "Hold-Until-the-Swish",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-24-pro-practice-gym-angled",
+      "title": "Practice Gym Eye-Level Phone Angle — Stephen Curry Two-Shot Routine",
+      "fps": 30,
+      "durationSec": 8.53,
+      "videoUrl": "./media/videos/ft-24-pro-practice-gym-angled.mp4",
+      "poseUrl": "./media/poses/ft-24-pro-practice-gym-angled.pose.json",
+      "initial": {
+        "expectedShots": 2,
+        "expectedOutcomes": [
+          "UNKNOWN",
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [],
+        "expectedGood": [
+          "stance_width",
+          "set_point_height",
+          "elbow_alignment",
+          "shoulders_level",
+          "arm_extension",
+          "shot_tempo",
+          "head_stability"
+        ],
+        "handedness": "right",
+        "cameraView": "angled",
+        "split": "dev",
+        "notes": "Empty practice gym filmed at eye-level from the baseline/wing (NOT a TV broadcast); Stephen Curry shooting two smooth one-motion free throws as an elite court-level reference."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 2,
+            "label": "2 shots",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1,
+              2
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "angled",
+            "label": "angled view",
+            "shots": [
+              1,
+              2
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_set_point",
+            "label": "Low Set Point",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "balance_drift",
+            "label": "Post-Release Balance Sway",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          }
+        ],
+        "releases": [
+          2.33,
+          7.27
+        ],
+        "drill": null,
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-25-holdout-gym-floor-angled",
+      "title": "Holdout — Phone on Rec Gym Floor, Amateur Free Throw (Angled)",
+      "fps": 30,
+      "durationSec": 7.5,
+      "videoUrl": "./media/videos/ft-25-holdout-gym-floor-angled.mp4",
+      "poseUrl": "./media/poses/ft-25-holdout-gym-floor-angled.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "no_follow_through"
+        ],
+        "expectedGood": [
+          "torso_lean"
+        ],
+        "handedness": "right",
+        "cameraView": "angled",
+        "split": "holdout",
+        "notes": "Untouched holdout clip: phone propped on rec-gym floor, amateur righty free throw from front-angled court view with quick wrist pull-back."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_release_point",
+            "label": "Low Release Point",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "short_arm_extension",
+            "label": "Incomplete Arm Extension",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "backward_fade",
+            "label": "Leaning Backward / Fading",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          }
+        ],
+        "releases": [
+          4.47
+        ],
+        "drill": "High Cookie-Jar Extension",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-26-holdout-gym-sideline-side",
+      "title": "Holdout — Gym Sideline Phone, Amateur Free Throw (Pure Side)",
+      "fps": 30,
+      "durationSec": 7.5,
+      "videoUrl": "./media/videos/ft-26-holdout-gym-sideline-side.mp4",
+      "poseUrl": "./media/poses/ft-26-holdout-gym-sideline-side.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "no_follow_through",
+          "low_set_point"
+        ],
+        "expectedGood": [
+          "torso_lean"
+        ],
+        "handedness": "right",
+        "cameraView": "side",
+        "split": "holdout",
+        "notes": "Untouched holdout clip: phone propped on gym sideline facing left in pure side profile, solo senior-league free throw practice."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "left",
+            "label": "left hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "angled",
+            "label": "angled view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "torso_collapse",
+            "label": "Chest Dropping at Load",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_set_point",
+            "label": "Low Set Point",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": true
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "shoulder_tilt",
+            "label": "Tilted Shoulders",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_release_point",
+            "label": "Low Release Point",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "short_arm_extension",
+            "label": "Incomplete Arm Extension",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "forward_torso_lean",
+            "label": "Lunging Forward at Release",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "no_follow_through",
+            "label": "Cut-Off Follow-Through",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          }
+        ],
+        "releases": [
+          4.97
+        ],
+        "drill": "Pound to High Set",
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-27-holdout-driveway-side",
+      "title": "Holdout — Backyard Driveway iPhone, Slow/Two-Motion Hitch Free Throw (Side)",
+      "fps": 30,
+      "durationSec": 11.5,
+      "videoUrl": "./media/videos/ft-27-holdout-driveway-side.mp4",
+      "poseUrl": "./media/poses/ft-27-holdout-driveway-side.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "two_motion_hitch",
+          "slow_release"
+        ],
+        "expectedGood": [
+          "set_point_height"
+        ],
+        "handedness": "right",
+        "cameraView": "side",
+        "split": "holdout",
+        "notes": "Untouched holdout clip: authentic backyard driveway iPhone, shooter holds ball paused at set point before extending (classic two-motion / slow tempo)."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "excessive_squat",
+            "label": "Over-Squatting Load",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "ft_no_dip",
+            "label": "No Rhythm Dip",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "two_motion_hitch",
+            "label": "Two-Motion Hitch",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "slow_release",
+            "label": "Sluggish Shot Tempo",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          }
+        ],
+        "releases": [
+          7.77
+        ],
+        "drill": null,
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-28-holdout-practice-gym-multi",
+      "title": "Holdout — Practice Gym Tripod Multi-Person Clean Free Throw (Side)",
+      "fps": 30,
+      "durationSec": 7.5,
+      "videoUrl": "./media/videos/ft-28-holdout-practice-gym-multi.mp4",
+      "poseUrl": "./media/poses/ft-28-holdout-practice-gym-multi.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [],
+        "expectedGood": [
+          "set_point_height",
+          "follow_through_hold",
+          "arm_extension"
+        ],
+        "handedness": "right",
+        "cameraView": "side",
+        "split": "holdout",
+        "notes": "Untouched holdout clip: court-level practice gym tripod with coaches standing nearby (multi-person tracking stress), clean pro free-throw mechanics."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "shallow_knee_load",
+            "label": "Stiff Knees / Shallow Load",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "head_instability",
+            "label": "Head Bobbing Off Target",
+            "shots": [
+              1
+            ],
+            "severity": "major",
+            "coach": false
+          }
+        ],
+        "releases": [
+          2.8
+        ],
+        "drill": null,
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-29-holdout-driveway-senior-side",
+      "title": "Holdout — Outdoor Driveway Tripod, Stiff-Knee Free Throw (Side)",
+      "fps": 30,
+      "durationSec": 7.5,
+      "videoUrl": "./media/videos/ft-29-holdout-driveway-senior-side.mp4",
+      "poseUrl": "./media/poses/ft-29-holdout-driveway-senior-side.pose.json",
+      "initial": {
+        "expectedShots": 1,
+        "expectedOutcomes": [
+          "UNKNOWN"
+        ],
+        "expectedFlaws": [
+          "shallow_knee_load"
+        ],
+        "expectedGood": [
+          "follow_through_hold"
+        ],
+        "handedness": "right",
+        "cameraView": "side",
+        "split": "holdout",
+        "notes": "Untouched holdout clip: outdoor driveway tripod side view, senior shooter shoots with minimal knee flexion (stiff legs / shallow knee load)."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 1,
+            "label": "1 shot",
+            "shots": []
+          },
+          {
+            "field": "handedness",
+            "value": "right",
+            "label": "right hand",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "cameraView",
+            "value": "side",
+            "label": "side view",
+            "shots": [
+              1
+            ]
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "low_release_point",
+            "label": "Low Release Point",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          },
+          {
+            "field": "expectedFlaws",
+            "value": "backward_fade",
+            "label": "Leaning Backward / Fading",
+            "shots": [
+              1
+            ],
+            "severity": "minor",
+            "coach": false
+          }
+        ],
+        "releases": [
+          3.93
+        ],
+        "drill": null,
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-neg-01-gym-pound-dribble",
+      "title": "Negative Non-Shot — Gym Waist-High Pound Dribbling (0 Shots)",
+      "fps": 30,
+      "durationSec": 7,
+      "videoUrl": "./media/videos/ft-neg-01-gym-pound-dribble.mp4",
+      "poseUrl": "./media/poses/ft-neg-01-gym-pound-dribble.pose.json",
+      "initial": {
+        "expectedShots": 0,
+        "expectedOutcomes": [],
+        "expectedFlaws": [],
+        "expectedGood": [],
+        "handedness": "right",
+        "cameraView": "front",
+        "split": "negative",
+        "notes": "Real non-shot negative clip: continuous stationary pound dribbles in gym — detector must emit 0 shots."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 0,
+            "label": "0 shots",
+            "shots": []
+          }
+        ],
+        "releases": [],
+        "drill": null,
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-neg-02-youth-dribble-combo",
+      "title": "Negative Non-Shot — School Gym Youth Dribble Combo (0 Shots)",
+      "fps": 30,
+      "durationSec": 8,
+      "videoUrl": "./media/videos/ft-neg-02-youth-dribble-combo.mp4",
+      "poseUrl": "./media/poses/ft-neg-02-youth-dribble-combo.pose.json",
+      "initial": {
+        "expectedShots": 0,
+        "expectedOutcomes": [],
+        "expectedFlaws": [],
+        "expectedGood": [],
+        "handedness": "right",
+        "cameraView": "front",
+        "split": "negative",
+        "notes": "Real non-shot negative clip: youth player doing pound + crossover dribbling on school gym court — detector must emit 0 shots."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 0,
+            "label": "0 shots",
+            "shots": []
+          }
+        ],
+        "releases": [],
+        "drill": null,
+        "mixed": false
+      }
+    },
+    {
+      "id": "ft-neg-03-floor-phone-dribble",
+      "title": "Negative Non-Shot — Gym Floor Phone Stationary Dribble Drill (0 Shots)",
+      "fps": 30,
+      "durationSec": 8,
+      "videoUrl": "./media/videos/ft-neg-03-floor-phone-dribble.mp4",
+      "poseUrl": "./media/poses/ft-neg-03-floor-phone-dribble.pose.json",
+      "initial": {
+        "expectedShots": 0,
+        "expectedOutcomes": [],
+        "expectedFlaws": [],
+        "expectedGood": [],
+        "handedness": "right",
+        "cameraView": "front",
+        "split": "negative",
+        "notes": "Real non-shot negative clip: phone propped on gym floor filming stationary between-the-legs dribbling — detector must emit 0 shots."
+      },
+      "ai": {
+        "items": [
+          {
+            "field": "expectedShots",
+            "value": 0,
+            "label": "0 shots",
+            "shots": []
+          }
+        ],
+        "releases": [],
+        "drill": null,
+        "mixed": false
+      }
+    }
+  ],
+  "taxonomy": {
+    "flaws": [
+      {
+        "id": "ft_narrow_stance",
+        "label": "Narrow Stance",
+        "description": "Feet sit closer together than shoulder width.",
+        "common": false,
+        "category": "stance_routine",
+        "faultIds": [
+          "ft_narrow_stance"
+        ]
+      },
+      {
+        "id": "ft_wide_stance",
+        "label": "Overly Wide Stance",
+        "description": "Feet spread noticeably wider than shoulder width.",
+        "common": false,
+        "category": "stance_routine",
+        "faultIds": [
+          "ft_wide_stance"
+        ]
+      },
+      {
+        "id": "stance_asymmetry",
+        "label": "Uneven Stance Weight",
+        "description": "Weight loads unevenly onto one foot before shooting.",
+        "common": false,
+        "category": "stance_routine",
+        "faultIds": [
+          "ft_stance_asymmetry"
+        ]
+      },
+      {
+        "id": "knee_valgus",
+        "label": "Knees Caving Inward",
+        "description": "Knees collapse inward toward each other during knee bend.",
+        "common": false,
+        "category": "stance_routine",
+        "faultIds": [
+          "ft_knee_valgus"
+        ]
+      },
+      {
+        "id": "rushed_footwork",
+        "label": "Rushed Pre-Shot Start",
+        "description": "Starts rising before feet and routine settle.",
+        "common": false,
+        "category": "stance_routine",
+        "faultIds": [
+          "ft_pre_shot_rush"
+        ]
+      },
+      {
+        "id": "shallow_knee_load",
+        "label": "Stiff Knees / Shallow Load",
+        "description": "Legs stay stiff with minimal knee bend before rising.",
+        "common": true,
+        "category": "leg_load_dip",
+        "faultIds": [
+          "ft_shallow_knee_load"
+        ]
+      },
+      {
+        "id": "excessive_squat",
+        "label": "Over-Squatting Load",
+        "description": "Sinks into an overly deep squat on the load.",
+        "common": false,
+        "category": "leg_load_dip",
+        "faultIds": [
+          "ft_excessive_squat"
+        ]
+      },
+      {
+        "id": "torso_collapse",
+        "label": "Chest Dropping at Load",
+        "description": "Chest drops/folds over knees during the dip.",
+        "common": false,
+        "category": "leg_load_dip",
+        "faultIds": [
+          "ft_torso_collapse_load"
+        ]
+      },
+      {
+        "id": "ft_no_dip",
+        "label": "No Rhythm Dip",
+        "description": "Shoots straight up without a natural rhythm dip.",
+        "common": false,
+        "category": "leg_load_dip",
+        "faultIds": [
+          "ft_no_dip"
+        ]
+      },
+      {
+        "id": "ft_deep_ball_dip",
+        "label": "Deep Ball Dip",
+        "description": "Ball drops down near knees/thighs before lifting.",
+        "common": false,
+        "category": "leg_load_dip",
+        "faultIds": [
+          "ft_deep_ball_dip"
+        ]
+      },
+      {
+        "id": "hip_sway_load",
+        "label": "Lateral Hip Sway",
+        "description": "Hips drift sideways during the knee load.",
+        "common": false,
+        "category": "leg_load_dip",
+        "faultIds": [
+          "ft_hip_shift_load"
+        ]
+      },
+      {
+        "id": "low_set_point",
+        "label": "Low Set Point",
+        "description": "Ball gathers/starts too low (chest or chin instead of brow).",
+        "common": true,
+        "category": "set_point_alignment",
+        "faultIds": [
+          "ft_low_set_point"
+        ]
+      },
+      {
+        "id": "high_set_point",
+        "label": "Overly High Set Point",
+        "description": "Brings ball too far back/high behind head.",
+        "common": false,
+        "category": "set_point_alignment",
+        "faultIds": [
+          "ft_high_set_point"
+        ]
+      },
+      {
+        "id": "ft_elbow_flare",
+        "label": "Elbow Flare",
+        "description": "Shooting elbow wings outward instead of staying under the ball.",
+        "common": true,
+        "category": "set_point_alignment",
+        "faultIds": [
+          "ft_elbow_flare"
+        ]
+      },
+      {
+        "id": "ft_elbow_over_tuck",
+        "label": "Elbow Over-Tucked",
+        "description": "Shooting elbow tucks inward across the midline.",
+        "common": false,
+        "category": "set_point_alignment",
+        "faultIds": [
+          "ft_elbow_over_tuck"
+        ]
+      },
+      {
+        "id": "ft_pinched_elbow_angle",
+        "label": "Pinched Elbow Angle",
+        "description": "Elbow folds too tightly (<75°) at set point.",
+        "common": false,
+        "category": "set_point_alignment",
+        "faultIds": [
+          "ft_pinched_elbow_angle"
+        ]
+      },
+      {
+        "id": "ft_open_elbow_angle",
+        "label": "Over-Open Elbow Angle",
+        "description": "Elbow starts too open/wide (>115°) at set point.",
+        "common": false,
+        "category": "set_point_alignment",
+        "faultIds": [
+          "ft_open_elbow_angle"
+        ]
+      },
+      {
+        "id": "guide_hand_interference",
+        "label": "Guide Hand Interference",
+        "description": "Off-hand stays on too long or thumb flicks the ball.",
+        "common": true,
+        "category": "set_point_alignment",
+        "faultIds": [
+          "ft_guide_hand_interference"
+        ]
+      },
+      {
+        "id": "shoulder_tilt",
+        "label": "Tilted Shoulders",
+        "description": "Shoulders tilt unevenly left-to-right at set/release.",
+        "common": false,
+        "category": "set_point_alignment",
+        "faultIds": [
+          "ft_shoulder_tilt"
+        ]
+      },
+      {
+        "id": "two_motion_hitch",
+        "label": "Two-Motion Hitch",
+        "description": "Noticeable pause or stop at the top before pushing forward.",
+        "common": true,
+        "category": "kinetic_sequencing",
+        "faultIds": [
+          "ft_two_motion_hitch"
+        ]
+      },
+      {
+        "id": "early_arm_fire",
+        "label": "Arm Firing Before Legs",
+        "description": "Arms start pushing up before the legs extend.",
+        "common": false,
+        "category": "kinetic_sequencing",
+        "faultIds": [
+          "ft_early_arm_fire"
+        ]
+      },
+      {
+        "id": "slow_release",
+        "label": "Sluggish Shot Tempo",
+        "description": "Very slow, deliberate upward rise from load to release.",
+        "common": false,
+        "category": "kinetic_sequencing",
+        "faultIds": [
+          "ft_slow_shot_tempo"
+        ]
+      },
+      {
+        "id": "rushed_tempo",
+        "label": "Rushed Upward Tempo",
+        "description": "Quick, hurried upward heave with rushed rhythm.",
+        "common": false,
+        "category": "kinetic_sequencing",
+        "faultIds": [
+          "ft_rushed_shot_tempo"
+        ]
+      },
+      {
+        "id": "head_instability",
+        "label": "Head Bobbing Off Target",
+        "description": "Head bobs or pulls off the rim during the shot.",
+        "common": false,
+        "category": "kinetic_sequencing",
+        "faultIds": [
+          "ft_head_instability"
+        ]
+      },
+      {
+        "id": "low_release_point",
+        "label": "Low Release Point",
+        "description": "Releases too low / pushes forward instead of up.",
+        "common": true,
+        "category": "release_trajectory",
+        "faultIds": [
+          "ft_low_release_point"
+        ]
+      },
+      {
+        "id": "short_arm_extension",
+        "label": "Incomplete Arm Extension",
+        "description": "Elbow stays bent instead of fully extending at release.",
+        "common": true,
+        "category": "release_trajectory",
+        "faultIds": [
+          "ft_short_arm_extension"
+        ]
+      },
+      {
+        "id": "forward_torso_lean",
+        "label": "Lunging Forward at Release",
+        "description": "Torso lunges forward toward the rim on release.",
+        "common": true,
+        "category": "release_trajectory",
+        "faultIds": [
+          "ft_forward_torso_lean"
+        ]
+      },
+      {
+        "id": "backward_fade",
+        "label": "Leaning Backward / Fading",
+        "description": "Leans or fades backward away from the line on release.",
+        "common": false,
+        "category": "release_trajectory",
+        "faultIds": [
+          "ft_backward_fade"
+        ]
+      },
+      {
+        "id": "flat_arc",
+        "label": "Flat Entry Arc",
+        "description": "Line-drive trajectory with very little arc.",
+        "common": false,
+        "category": "release_trajectory",
+        "faultIds": [
+          "ft_flat_entry_arc"
+        ]
+      },
+      {
+        "id": "no_follow_through",
+        "label": "Cut-Off Follow-Through",
+        "description": "Shooting hand pulls back or drops right after release.",
+        "common": true,
+        "category": "follow_through_consistency",
+        "faultIds": [
+          "ft_cutoff_follow_through"
+        ]
+      },
+      {
+        "id": "follow_through_swipe",
+        "label": "Follow-Through Swipe",
+        "description": "Wrist/arm swipes sideways across the body on finish.",
+        "common": false,
+        "category": "follow_through_consistency",
+        "faultIds": [
+          "ft_follow_through_swipe"
+        ]
+      },
+      {
+        "id": "balance_drift",
+        "label": "Post-Release Balance Sway",
+        "description": "Body drifts or steps off balance right after shooting.",
+        "common": true,
+        "category": "follow_through_consistency",
+        "faultIds": [
+          "ft_post_release_sway"
+        ]
+      },
+      {
+        "id": "ft_inconsistent_set_point",
+        "label": "Inconsistent Set Point",
+        "description": "Set point height shifts noticeably rep to rep.",
+        "common": false,
+        "category": "follow_through_consistency",
+        "faultIds": [
+          "ft_inconsistent_set_point"
+        ]
+      },
+      {
+        "id": "ft_inconsistent_tempo",
+        "label": "Inconsistent Shot Tempo",
+        "description": "Shot timing changes noticeably from rep to rep.",
+        "common": false,
+        "category": "follow_through_consistency",
+        "faultIds": [
+          "ft_inconsistent_tempo"
+        ]
+      },
+      {
+        "id": "elbow_alignment",
+        "label": "elbow alignment issue (unspecified)",
+        "description": "Your elbow flares outward",
+        "common": false,
+        "category": "set_point_alignment",
+        "faultIds": [
+          "ft_elbow_flare",
+          "ft_elbow_over_tuck"
+        ]
+      }
+    ],
+    "good": [
+      {
+        "id": "stance_width",
+        "label": "Balanced stance",
+        "faultIds": [
+          "ft_narrow_stance",
+          "ft_wide_stance"
+        ]
+      },
+      {
+        "id": "knee_load",
+        "label": "Good knee bend",
+        "faultIds": [
+          "ft_shallow_knee_load",
+          "ft_excessive_squat"
+        ]
+      },
+      {
+        "id": "dip_depth",
+        "label": "Controlled dip",
+        "faultIds": [
+          "ft_no_dip",
+          "ft_deep_ball_dip"
+        ]
+      },
+      {
+        "id": "set_point_height",
+        "label": "Good set height",
+        "faultIds": [
+          "ft_low_set_point",
+          "ft_high_set_point"
+        ]
+      },
+      {
+        "id": "elbow_alignment",
+        "label": "Elbow aligned",
+        "faultIds": [
+          "ft_elbow_flare",
+          "ft_elbow_over_tuck"
+        ]
+      },
+      {
+        "id": "elbow_angle_set",
+        "label": "Elbow at 90°",
+        "faultIds": [
+          "ft_pinched_elbow_angle",
+          "ft_open_elbow_angle"
+        ]
+      },
+      {
+        "id": "shoulders_level",
+        "label": "Level shoulders",
+        "faultIds": [
+          "ft_shoulder_tilt"
+        ]
+      },
+      {
+        "id": "lower_upper_sequence",
+        "label": "Legs and arms in sync",
+        "faultIds": [
+          "ft_two_motion_hitch",
+          "ft_early_arm_fire"
+        ]
+      },
+      {
+        "id": "shot_tempo",
+        "label": "Smooth tempo",
+        "faultIds": [
+          "ft_slow_shot_tempo",
+          "ft_rushed_shot_tempo"
+        ]
+      },
+      {
+        "id": "head_stability",
+        "label": "Steady head",
+        "faultIds": [
+          "ft_head_instability"
+        ]
+      },
+      {
+        "id": "release_height",
+        "label": "High release",
+        "faultIds": [
+          "ft_low_release_point"
+        ]
+      },
+      {
+        "id": "arm_extension",
+        "label": "Full extension",
+        "faultIds": [
+          "ft_short_arm_extension"
+        ]
+      },
+      {
+        "id": "torso_lean",
+        "label": "Upright torso",
+        "faultIds": [
+          "ft_forward_torso_lean",
+          "ft_backward_fade"
+        ]
+      },
+      {
+        "id": "follow_through_hold",
+        "label": "Held follow-through",
+        "faultIds": [
+          "ft_cutoff_follow_through"
+        ]
+      },
+      {
+        "id": "landing_drift",
+        "label": "Balanced finish",
+        "faultIds": [
+          "ft_post_release_sway"
+        ]
+      }
+    ]
+  }
+}
