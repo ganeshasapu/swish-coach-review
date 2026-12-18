@@ -27,10 +27,6 @@
 			<h1>Coach Film Review</h1>
 			<button id="drawer" aria-controls="rail">Clips</button>
 			<div class="headerRight">
-				<button id="coachBadge" class="pillBtn" title="Set your name or switch reviewer">
-					<span class="dot"></span>
-					<span id="coachNameLabel">Set your name</span>
-				</button>
 				<button id="helpBtn" class="pillBtn" title="How to review clips">
 					? How it works
 				</button>
@@ -184,20 +180,9 @@
 						</div>
 					</li>
 				</ol>
-				<form id="coachForm" class="coachForm">
-					<label for="coachNameInput">Your name (keeps your reviews separate from other coaches)</label>
-					<div class="coachInputRow">
-						<input
-							id="coachNameInput"
-							type="text"
-							placeholder="e.g. Coach Mike"
-							maxlength="50"
-							autocomplete="name"
-						/>
-						<button type="submit" id="startReviewBtn">Start Reviewing →</button>
-					</div>
-					<p id="coachNameHint" class="modalHint"></p>
-				</form>
+				<div class="guideFooter">
+					<button type="button" id="startReviewBtn">Start Reviewing →</button>
+				</div>
 			</div>
 		</div>
 

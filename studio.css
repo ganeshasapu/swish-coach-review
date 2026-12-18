@@ -1236,27 +1236,11 @@ kbd {
 	font-size: 12.5px;
 	line-height: 1.4;
 }
-.coachForm {
+.guideFooter {
 	border-top: 1px solid var(--line);
 	padding-top: 16px;
-}
-.coachForm label {
-	display: block;
-	font-size: 13px;
-	font-weight: 700;
-	margin-bottom: 8px;
-}
-.coachInputRow {
 	display: flex;
-	gap: 8px;
-}
-.coachInputRow input {
-	flex: 1;
-	padding: 10px 12px;
-	border-radius: 10px;
-	border: 1.5px solid #c5d0de;
-	font: inherit;
-	font-size: 14px;
+	justify-content: flex-end;
 }
 #startReviewBtn {
 	background: var(--orange);
@@ -1264,15 +1248,12 @@ kbd {
 	border: 0;
 	font-size: 14px;
 	font-weight: 750;
-	padding: 10px 16px;
+	padding: 11px 20px;
+	width: 100%;
 	white-space: nowrap;
 }
 #startReviewBtn:hover {
 	background: var(--orange-hover);
-}
-.modalHint {
-	margin-top: 8px;
-	font-size: 12px;
 }
 
 /* Responsive */

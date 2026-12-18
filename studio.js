@@ -49,13 +49,13 @@ let moreOpen = false;
 let goodOpen = false;
 let timer;
 
-function staticStorageKey(slug = activeReviewerSlug) {
-	return `swish_coach_reviews_v1_${slug || "coach"}`;
+function staticStorageKey() {
+	return "swish_coach_reviews_v1";
 }
 
-function loadStaticLabels(slug = activeReviewerSlug) {
+function loadStaticLabels() {
 	try {
-		const raw = localStorage.getItem(staticStorageKey(slug));
+		const raw = localStorage.getItem(staticStorageKey());
 		const parsed = raw ? JSON.parse(raw) : {};
 		return parsed && typeof parsed === "object" && !Array.isArray(parsed)
 			? parsed
@@ -65,9 +65,9 @@ function loadStaticLabels(slug = activeReviewerSlug) {
 	}
 }
 
-function saveStaticLabels(nextLabels, slug = activeReviewerSlug) {
+function saveStaticLabels(nextLabels) {
 	try {
-		localStorage.setItem(staticStorageKey(slug), JSON.stringify(nextLabels));
+		localStorage.setItem(staticStorageKey(), JSON.stringify(nextLabels));
 	} catch {}
 }
 
@@ -257,11 +257,6 @@ function createFreshDraft(c) {
 }
 
 function updateCoachHeader() {
-	$("coachNameLabel").textContent = coachName
-		? coachName
-		: publicMode
-			? "Enter your name"
-			: "Local (Primary)";
 	$("exportLink").href = apiUrl("/api/export");
 	const shareBtn = $("shareReviewsBtn");
 	if (shareBtn) {
@@ -936,11 +931,6 @@ $("stepExtras").onclick = (e) => {
 
 async function save(recheck = false) {
 	if (busy || !clip) return;
-	if (publicMode && !activeReviewerSlug) {
-		openGuideModal(true);
-		notify("Please enter your name first so your reviews are saved.");
-		return;
-	}
 	const list = filtered();
 	const next = list[list.indexOf(clip) + 1];
 	busy = true;
@@ -1008,55 +998,22 @@ $("sync").onclick = async () => {
 	}
 };
 
-// Guide & Coach Name Modal
-function openGuideModal(force = false) {
-	$("coachNameInput").value = coachName;
-	$("coachNameHint").textContent = publicMode
-		? "Enter your name to start — your reviews save automatically under your name."
-		: "Leave blank to edit the primary eval file (human-labels.json), or enter a name for a separate coach review.";
+// Guide Modal
+function openGuideModal() {
 	$("guideModal").hidden = false;
-	$("guideModal").dataset.forced = force ? "1" : "0";
-	setTimeout(() => $("coachNameInput").focus(), 40);
 }
 
 function closeGuideModal() {
-	if ($("guideModal").dataset.forced === "1" && publicMode && !activeReviewerSlug) {
-		return;
-	}
 	$("guideModal").hidden = true;
-}
-
-$("helpBtn").onclick = () => openGuideModal(false);
-$("coachBadge").onclick = () => openGuideModal(false);
-$("guideModal").onclick = (e) => {
-	if (e.target === $("guideModal")) closeGuideModal();
-};
-
-$("coachForm").onsubmit = async (e) => {
-	e.preventDefault();
-	const entered = $("coachNameInput").value.trim();
-	if (publicMode && !entered) {
-		notify("Please enter your name so we know whose reviews these are.");
-		$("coachNameInput").focus();
-		return;
-	}
-	const nextSlug = entered ? slugify(entered) : null;
-	const switched = nextSlug !== activeReviewerSlug;
-	coachName = entered;
-	activeReviewerSlug = nextSlug;
 	try {
-		if (entered) localStorage.setItem("swish_coach_name", entered);
-		else localStorage.removeItem("swish_coach_name");
 		localStorage.setItem("swish_guide_seen", "1");
 	} catch {}
-	$("guideModal").dataset.forced = "0";
-	closeGuideModal();
-	updateCoachHeader();
-	if (switched) {
-		drafts.clear();
-		draftMeta.clear();
-		await bootstrap();
-	}
+}
+
+$("helpBtn").onclick = () => openGuideModal();
+$("startReviewBtn").onclick = () => closeGuideModal();
+$("guideModal").onclick = (e) => {
+	if (e.target === $("guideModal")) closeGuideModal();
 };
 
 window.addEventListener("beforeunload", (e) => {
@@ -1068,7 +1025,7 @@ window.addEventListener("beforeunload", (e) => {
 
 // Export / Share Reviews Modal (Static GitHub Pages mode)
 function exportFilename() {
-	return `coach-review-${activeReviewerSlug || "coach"}.json`;
+	return "swish-coach-reviews.json";
 }
 
 function exportJsonString() {
@@ -1082,7 +1039,7 @@ function openExportModal() {
 			? "🎉 All 32 clips reviewed!"
 			: `${done} of ${clips.length} clips reviewed`;
 	$("exportSummary").textContent = done
-		? `Saved in your browser under "${coachName || "Coach"}". Send your reviews file back via text, email, or download.`
+		? "Saved in your browser automatically. Send your reviews file back via text, email, or download."
 		: "Review at least one clip first, then download or share your results here.";
 	const file = new File([exportJsonString()], exportFilename(), {
 		type: "application/json",
@@ -1224,19 +1181,13 @@ async function bootstrap() {
 	}
 }
 
-// Initialize coach name from URL (?coach=...) or localStorage
-const urlCoach = new URLSearchParams(location.search).get("coach")?.trim();
-let storedCoach = "";
 let seenGuide = false;
 try {
-	storedCoach = localStorage.getItem("swish_coach_name") ?? "";
 	seenGuide = localStorage.getItem("swish_guide_seen") === "1";
 } catch {}
-coachName = urlCoach || storedCoach;
-activeReviewerSlug = coachName ? slugify(coachName) : null;
 updateCoachHeader();
 
 await bootstrap();
-if ((publicMode && !activeReviewerSlug) || (!publicMode && !seenGuide)) {
-	openGuideModal(publicMode && !activeReviewerSlug);
+if (!seenGuide) {
+	openGuideModal();
 }
